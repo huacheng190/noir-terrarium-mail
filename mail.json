@@ -1,12 +1,12 @@
 {
   "mails": [
     {
-      "id": "xmas-2026-12-25",
-      "title": "개굴 개굷",
+      "id": "xmas2-2026-12-25",
+      "title": "모두 뽑기에 쓰세요.",
       "date": "2026-12-25",
-      "body": "개굴 개굴 개구울 개굴 개굷.",
+      "body": "지원금 입니다.",
       "rewards": {
-        "wishes": 261225,
+        "wishes": 1000000,
         "mealworm": 0,
         "superMealworm": 0
       }
