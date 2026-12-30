@@ -1,12 +1,12 @@
 {
   "mails": [
     {
-      "id": "atxmas-2026-12-25",
-      "title": "2026.12.26",
-      "date": "2026-12-25",
+      "id": "1230last-2026-12-25",
+      "title": "신규 테마 출시 기념",
+      "date": "2026-12-30",
       "body": "생일 축하 겸 지원 소원.",
       "rewards": {
-        "wishes": 261226,
+        "wishes": 50000,
         "mealworm": 0,
         "superMealworm": 0
       }
